@@ -1,0 +1,15 @@
+# hosts/laptop/packages.txt: только для ноутбука
+
+# --- Питание и яркость ---
+tlp
+brightnessctl
+
+# --- Графика Intel ---
+intel-media-driver
+libva-intel-driver
+vulkan-intel
+lib32-mesa
+lib32-vulkan-intel
+
+# --- Прошивки ---
+sof-firmware

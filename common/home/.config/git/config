@@ -1,0 +1,27 @@
+[includeIf "hasconfig:remote.*.url:*codeberg.org*/**"]
+    path = ~/.config/git/config.codeberg
+
+[includeIf "hasconfig:remote.*.url:*github.com*/**"]
+    path = ~/.config/git/config.github
+
+[init]
+    defaultBranch = main
+
+[core]
+    editor = nvim
+    autocrlf = input
+
+[push]
+    default = simple
+    autoSetupRemote = true
+    followTags = true
+
+[diff]
+    algorithm = histogram
+    colorMoved = default
+
+[branch]
+    sort = -committerdate
+
+[help]
+    autocorrect = prompt

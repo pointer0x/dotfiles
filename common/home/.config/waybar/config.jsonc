@@ -1,0 +1,89 @@
+{
+    "layer": "top",
+    "height": 25,
+    "spacing": 14,
+    "reload_style_on_change": true,
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-left": [
+        "sway/workspaces",
+        "sway/mode",
+        "sway/language",
+        "mpris"
+    ],
+
+    "modules-right": [
+        "memory",
+        "cpu",
+        "temperature",
+        "battery"
+    ],
+
+    "sway/mode": {
+        "format": "{}",
+        "tooltip": false
+    },
+
+    "temperature": {
+        "interval": 3,
+        "warning-treshold": 75,
+        "critical-threshold": 90,
+
+        "format": " {temperatureC}°C",
+        "format-warning": " {temperatureC}°C",
+        "format-critical": " {temperatureC}°C"
+    },
+
+    "memory": {
+        "interval": 5,
+        "format": " {used:0.1f} GiB",
+        "tooltip": true,
+        "tooltip-format": "RAM: {used:0.1f} / {total:0.1f} GiB\nSwap: {swapUsed:0.1f} / {swapTotal:0.1f} GiB"
+    },
+
+    "sway/workspaces": {
+        "format": "{name}",
+        "disable-click": true,
+        "disable-scroll": true
+    },
+
+    "clock": {
+        "format": "󰔟 {:%H:%M / %d.%m.%y}",
+        "tooltip": true,
+        "tooltip-format": "{calendar}"
+    },
+
+    "cpu": {
+        "interval": 5,
+        "format": " {usage}%",
+        "states": {
+            "good": 0,
+            "warning": 70,
+            "critical": 90
+        } 
+    },
+
+    "battery": {
+        "interval": 60,
+        "format": "{icon} {capacity}%",
+        "bat": "BAT0",
+        "states": {
+            "good": 100,
+            "warning": 40,
+            "critical": 20
+        },
+        "format-icons": {
+            "default": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰁹"],
+            "charging": ["󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂅"]
+        },
+        "format-plugged": "󰚥 {capacity}%"
+    },
+
+    "mpris": {
+        "format": "󰝚 {player} ({status})",
+        "tooltip": true,
+        "tooltip-fomat": "{dynamic}"
+    }
+}

@@ -1,0 +1,4 @@
+[user]
+    name = uvi
+    email = uvi@noreply.codeberg.org
+    signkey = ~/.ssh/id_codeberg.pub

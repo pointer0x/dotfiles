@@ -1,0 +1,6 @@
+# Thunar floating windows
+for_window [app_id="xdg-desktop-portal-gtk" title="^(Save Image|Save File|Save as|File Upload|Open Files|Open File)"] resize set 800 500
+
+# KeePassXC windows
+for_window [app_id="org.keepassxc.KeePassXC" title="KeePassXC$"] move container to workspace 9
+for_window [app_id="org.keepassxc.KeePassXC" title="Generate Password"] floating enable, resize set 800 500

@@ -1,0 +1,29 @@
+set $mod Mod4
+
+set $left h
+set $down j
+set $up k
+set $right l
+
+set $border_size 2
+set $floating_border_size 2
+
+set $cursor_theme Bibata-Modern-Classic
+set $cursor_size 24
+
+set $screenshot grim - | tee "$HOME/Pictures/ScreenShots/$(date +%R-%d.%m.%y).png" | wl-copy -t image/png
+set $screenshot_selective grim -g "$(slurp)" - | tee "$HOME/Pictures/ScreenShots/$(date +%R-%d.%m.%y).png" | wl-copy -t image/png
+set $screenshot_edit_last swappy -f "$HOME/Pictures/ScreenShots/$(ls -t $HOME/Pictures/ScreenShots | head -n 1)"
+
+set $set_random_wallpaper $HOME/.config/sway/scripts/random-wallpaper.zsh
+
+set $browser librewolf
+set $term foot
+set $filemanager thunar
+set $filemanager_tui foot yazi
+
+set $menu fuzzel
+set $menu_emoji $HOME/.config/sway/scripts/emojis-menu.zsh
+set $menu_power $HOME/.config/sway/scripts/power-menu.zsh
+set $menu_tui $HOME/.config/sway/scripts/tui-menu.zsh
+set $menu_cliphist $HOME/.config/sway/scripts/cliphist-menu.zsh

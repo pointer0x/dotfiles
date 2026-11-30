@@ -1,0 +1,11 @@
+include ~/.config/sway/config.d/vars
+include ~/.config/sway/config.d/output
+include ~/.config/sway/config.d/input
+include ~/.config/sway/config.d/binds
+include ~/.config/sway/config.d/cursor
+include ~/.config/sway/config.d/autostart
+include ~/.config/sway/config.d/modes
+include ~/.config/sway/config.d/client
+include ~/.config/sway/config.d/window_rules
+include ~/.config/sway/config.d/swayidle
+

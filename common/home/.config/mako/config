@@ -1,0 +1,19 @@
+# === Global appearance ===
+anchor=top-center
+default-timeout=3000
+font=JetBrainsMonoNerdFont
+
+background-color=#1e1e2e
+text-color=#cdd6f4
+border-color=#cba6f7
+progress-color=over #313244
+
+# === Critical/high urgency — bigger, orange border ===
+[urgency=high]
+border-color=#fab387
+width=400
+height=200
+padding=10
+border-size=3
+max-icon-size=128
+

@@ -1,0 +1,151 @@
+# common/packages.txt: пакеты для всех хостов
+
+# --- Ставится при установке системы (pacstrap / archinstall) ---
+# base
+# linux
+# linux-firmware
+# intel-ucode
+# efibootmgr
+# arch-install-scripts
+# paru
+
+# --- Система и базовые утилиты ---
+opendoas
+git
+rsync
+reflector
+man-db
+nano
+tree
+unzip
+unrar
+zip
+bc
+jq
+fzf
+htmlq
+pwgen
+tinyxxd
+inetutils
+bind
+nmap
+tcpdump
+openbsd-netcat
+sshfs
+iwd
+impala
+mesa-utils
+
+# --- Wayland / sway ---
+sway
+swaybg
+swayidle
+swaylock
+swayimg
+hypridle
+hyprpicker
+waybar
+fuzzel
+mako
+foot
+grim
+slurp
+swappy
+wl-clipboard
+wf-recorder
+wev
+xwayland-satellite
+qt5-wayland
+polkit-gnome
+xdg-desktop-portal-gtk
+xdg-desktop-portal-wlr
+xdg-utils
+libnotify
+
+# --- Звук / видео ---
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+wiremix
+mpv
+mpv-mpris
+ffmpeg
+ffmpegthumbnailer
+cmus
+cava
+audacity
+
+# --- Шеллы, терминал, редакторы ---
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+tmux
+neovim
+zed
+yazi
+btop
+fastfetch
+onefetch
+pfetch-rs
+gum
+termshark
+ttyper
+tokei
+progress
+cmatrix
+
+# --- Файлы / GUI-утилиты ---
+thunar
+thunar-archive-plugin
+thunar-volman
+tumbler
+gvfs
+filelight
+keepassxc
+libreoffice-fresh
+anki
+syncthing
+qbittorrent
+miniserve
+android-tools
+
+# --- Браузеры и мессенджеры ---
+firefox
+chromium
+helium-browser-bin
+tor-browser-bin
+w3m
+freetube-bin
+telegram-desktop
+
+# --- Разработка ---
+clang
+rustup
+npm
+uv
+luarocks
+opencode
+docker
+docker-buildx
+docker-compose
+
+# --- Игры и Wine ---
+wine
+mindustry-bin
+freesmlauncher-bin
+packwiz-git
+
+# --- Сеть / VPN / обход блокировок ---
+cloudflare-warp-bin
+zapret2-bin
+
+# --- Темы, шрифты, иконки ---
+catppuccin-gtk-theme-mocha
+bibata-cursor-theme-bin
+papirus-icon-theme
+terminus-font
+ttf-jetbrains-mono-nerd
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
