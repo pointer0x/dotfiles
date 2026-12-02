@@ -1,0 +1,21 @@
+[Match]
+Type=ether wlan
+Name=!veth* !docker* !br-* !virbr*
+
+[Network]
+DHCP=yes
+
+[DHCPv4]
+UseDNS=no
+UseNTP=no
+UseHostname=no
+SendHostname=no
+ClientIdentifier=mac
+
+[DHCPv6]
+UseDNS=no
+UseNTP=no
+UseHostname=no
+
+[IPv6AcceptRA]
+UseDNS=no

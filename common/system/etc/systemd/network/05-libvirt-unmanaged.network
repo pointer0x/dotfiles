@@ -1,0 +1,5 @@
+[Match]
+Name=vnet* virbr*
+
+[Link]
+Unmanaged=yes
