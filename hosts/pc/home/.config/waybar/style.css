@@ -1,0 +1,17 @@
+* {
+    all: unset;
+    font-family: JetBrainsMono Nerd Font;
+    font-size: 14px;
+    color: #cdd6f4;
+}
+
+window { background-color: #1e1e2e; }
+tooltip { background-color: #181825; }
+
+#temperature { margin-right: 10px; }
+#workspaces button { padding: 0px 8px; }
+#workspaces button.focused { background-color: #11111b; }
+#workspaces button.urgent { background-color: #f38ba8 }
+
+#mode { background-color: #cba6f7; padding: 0 8px; color: #1e1e2e;}
+
