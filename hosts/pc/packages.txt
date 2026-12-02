@@ -2,4 +2,4 @@
 
 # --- Драйверы NVIDIA ---
 nvidia-open
-lib32-nvidia-utils   # нужно для wine / 32-битных игр
+lib32-nvidia-utils
