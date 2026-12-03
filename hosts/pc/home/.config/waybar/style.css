@@ -13,5 +13,9 @@ tooltip { background-color: #181825; }
 #workspaces button.focused { background-color: #11111b; }
 #workspaces button.urgent { background-color: #f38ba8 }
 
+#cpu.good { color: #a6e3a1; }
+#cpu.warning { color: #f9e2af; }
+#cpu.critical, #temperature.critical { color: #f38ba8; }
+
 #mode { background-color: #cba6f7; padding: 0 8px; color: #1e1e2e;}
 
